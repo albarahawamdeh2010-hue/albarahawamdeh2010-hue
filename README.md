@@ -19,5 +19,3 @@ I build software projects focused on AI evaluation, backend systems, data proces
 - **Data and AI:** PostgreSQL, pgvector, Pandas, RAG, model benchmarking, evaluation metrics
 - **Engineering tools:** Git, GitHub Actions, Docker, Pytest
 
-*Skills listed here reflect technologies used in my published projects and ongoing technical development; depth of experience varies by technology.*
----
