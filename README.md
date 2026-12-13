@@ -20,13 +20,4 @@ I build software projects focused on AI evaluation, backend systems, data proces
 - **Engineering tools:** Git, GitHub Actions, Docker, Pytest
 
 *Skills listed here reflect technologies used in my published projects and ongoing technical development; depth of experience varies by technology.*
-
----
-
-## Credentials
-
-I have earned **26 IBM SkillsBuild digital credentials**, issued through Credly.
-
-[View my GitHub repositories](https://github.com/albarahawamdeh2010-hue?tab=repositories) · [IBM SkillsBuild](https://skillsbuild.org/) · [Credly](https://www.credly.com/)
-
 ---
